@@ -1,5 +1,7 @@
 # LabA Self-Hosted Lab Platform
 
+한국어 버전: [[LabA 자체 호스팅 연구실 플랫폼|Home-ko]]
+
 This wiki is the operator-facing map for the LabA self-hosted research platform.
 It summarizes what is running, which checks matter, and where an administrator
 should look first.
@@ -45,4 +47,3 @@ Phase 2-5 full-pass path.
 - Run destructive actions only after preserving data and logs.
 - If a route-level Nginx change fails, validate with `nginx -t`, restore the
   previous route file, and recreate only `nginx`.
-
